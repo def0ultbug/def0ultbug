@@ -4,7 +4,7 @@ Software engineer working across systems programming and applied AI, mostly wher
 
 I build security tooling and agentic AI systems — automation that reasons over infrastructure, code, and offensive security workflows. Currently focused on LLM-based agents, RAG pipelines, and applying them to security auditing and automation.
 
-Stack: Python, Go, rust, ruby, TypeScript. Background in offensive security and systems-level work.
+Stack: Python, Go, Rust, Ruby, TypeScript. Background in offensive security and systems-level work.
 
 **Interests:** agentic automation, offensive tooling.
 
