@@ -8,4 +8,4 @@ Stack: Python, Go, Rust, Ruby, TypeScript. Background in offensive security and 
 
 **Interests:** agentic automation, offensive tooling.
 
-[LinkedIn](https://linkedin.com/in/youssef-mahfoudh-084760270/) · [X/Twitter](https://x.com/Def0ultBng)
+[Blog](https://def0ultbug.github.io) · [LinkedIn](https://linkedin.com/in/youssef-mahfoudh-084760270/) · [X/Twitter](https://x.com/Def0ultBng)
